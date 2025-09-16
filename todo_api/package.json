@@ -1,0 +1,20 @@
+{
+  "name": "backend-dev",
+  "version": "1.0.0",
+  "description": "Small Todo API project",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "nodemon server.js",
+    "dev":"nodemon server.js"
+  },
+  "keywords": [],
+  "author": "Saad N",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
